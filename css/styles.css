@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Momo+Trust+Display&family=Roboto:ital,wdth,wght@0,75..100,100..900;1,75..100,100..900&display=swap');
+
+h1,h2,h3 {font-family: "Momo Trust Display", sans-serif;
+  font-weight: 400;
+  font-style: normal!important;}
+
+
+body{
+      font-family: "Roboto", sans-serif;
+    background-color: aliceblue;
+}
+
+  
+#interior img{
+    width: 22vw;
+    height: auto;
+}
+
+:root{
+    --bs-heading-color:rgb(0, 189, 252);
+
+}
+
+h2{
+    color: var(--bs-heading-color)
+}
+
+h1{
+    color: black;
+    font-size: calc(1rem+3vw) ;
+}
+
+strong{
+        font-style: italic;
+}
+
+em{
+    font-weight: 600;
+}
+
+h2{
+    font-size: 2rem;
+}
+
+footer h3{
+    font-size: 2em;
+}
+
+.email{
+    color: aqua;
+}
